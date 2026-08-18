@@ -1,0 +1,13 @@
+# Private planning
+series-plan.md
+
+# Raw lesson editing assets
+*/editing/
+
+# Local Codex video automation
+.agents/
+AGENTS.md
+.tools/
+
+# macOS metadata
+.DS_Store
