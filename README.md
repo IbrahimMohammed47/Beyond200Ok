@@ -11,14 +11,7 @@
 
 ## الحلقات
 
-### 01 — N+1 Query Problem
-
-## التشغيل
-
-```bash
-npm install
-npm run typecheck
-npx tsx 1-nplus1/index.ts
-```
+- [01 — N+1 Query Problem](1-nplus1/README.md)
+- [02 — Lost Update](2-lostupdate/README.md)
 
 ---

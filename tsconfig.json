@@ -3,9 +3,11 @@
     "target": "ES2022",
     "module": "NodeNext",
     "moduleResolution": "NodeNext",
+    "allowImportingTsExtensions": true,
     "lib": ["ES2022", "DOM"],
+    "types": ["node"],
     "strict": true,
     "noEmit": true
   },
-  "include": ["**.ts", "1-nplus1", "1-nplus1/1-nplus1.ts"]
+  "include": ["**/*.ts"]
 }
