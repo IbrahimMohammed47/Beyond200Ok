@@ -14,5 +14,6 @@
 - [01 — N+1 Query Problem](1-nplus1/README.md)
 - [02 — Lost Update](2-lostupdate/README.md)
 - [03 — Noisy Neighbor](3-noisyneighbor/README.md)
+- [04 — HOL Blocking](4-holblocking/README.md)
 
 ---
